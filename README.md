@@ -8,8 +8,7 @@ I'm a **Salesforce Developer Fresher** passionate about CRM, cloud technologies,
 * 💻 Salesforce Developer 
 * ⚡ Skilled in **Apex, LWC, SOQL, Triggers, Flows**
 * 🔧 Building real-world Salesforce projects
-* 🌱 Currently learning **Advanced LWC, Integrations, Cloud Technologies & Agentforce**
-* 🎯 Goal: Become a professional Salesforce Developer
+
 
 ---
 
