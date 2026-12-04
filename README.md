@@ -4,7 +4,7 @@
 
 I'm a **Salesforce Developer Fresher** passionate about CRM, cloud technologies, and building real-world Salesforce applications.
 
-* 🎓 Final-year Computer Science student
+
 * 💻 Salesforce Developer Fresher
 * ⚡ Skilled in **Apex, LWC, SOQL, Triggers, Flows**
 * 🔧 Building real-world Salesforce projects
