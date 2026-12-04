@@ -53,12 +53,6 @@ Salesforce payment management application with transaction tracking and dashboar
 
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=tejas6533&theme=dark&show_icons=true&hide_border=false" alt="GitHub Stats"/>
-</p>
-
 ---
 
 # 💻 Top Languages
