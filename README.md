@@ -51,15 +51,7 @@ Salesforce payment management application with transaction tracking and dashboar
 `Apex` `LWC` `Experience Cloud` `API Integration`
 
 ---
-
 ---
-
-# 💻 Top Languages
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=tejas6533&layout=compact&theme=dark&hide_border=false" alt="Top Languages"/>
-</p>
-
 
 
 
