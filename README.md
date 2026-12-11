@@ -50,6 +50,13 @@ Salesforce payment management application with transaction tracking and dashboar
 
 `Apex` `LWC` `Experience Cloud` `API Integration`
 
+### 💳 Playsphere 
+Multiplayer Gaming and Entertainment Platform
+
+**Technologies:**
+
+`Python` `Django` `Typescript` 
+
 ---
 ---
 
