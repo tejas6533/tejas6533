@@ -77,6 +77,4 @@ Multiplayer Gaming and Entertainment Platform
 
 ### Always Learning. Always Building. Always Improving. 🚀
 
-<p align="center">
-  ⭐ Feel free to check out my repositories and projects!
-</p>
+
