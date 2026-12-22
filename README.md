@@ -8,12 +8,13 @@
 
 <br/>
 
-<p>
-Building intelligent software with Salesforce, Python, Django, React, and modern AI technologies.
-Focused on developing scalable applications that combine backend engineering,
-artificial intelligence, and thoughtful product design.
+ <p>
+Building scalable applications with Salesforce and modern full-stack technologies.
+Passionate about developing CRM solutions using Apex, Lightning Web Components (LWC),
+and Salesforce automation, while creating dynamic web applications with Python,
+Django, React, and TypeScript. Focused on delivering efficient, user-friendly
+solutions that solve real-world business problems.
 </p>
-
 <br/>
 
 <a href="https://github.com/tejas6533">
