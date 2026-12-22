@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3500&pause=1200&color=DC143C&center=true&vCenter=true&width=850&lines=Building+AI+Systems;Developing+Salesforce+Solutions;Designing+Backend+Architectures;Creating+Intelligent+Applications;Always+Learning.+Always+Building." />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3500&pause=1200&color=DC143C&center=true&vCenter=true&width=850&lines=Developing+Salesforce+Solutions;Always+Learning.+Always+Building." />
 
 <br/>
 
