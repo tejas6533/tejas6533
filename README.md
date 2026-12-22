@@ -1,80 +1,140 @@
-# 👋 Hi, I'm Tejas Tagde
+# Tejas Tagde
 
-### 🚀 Salesforce Developer Fresher | LWC | Apex | SOQL | Salesforce Cloud
+### Salesforce Developer |  Full-Stack Developer
 
-I'm a **Salesforce Developer Fresher** passionate about CRM, cloud technologies, and building real-world Salesforce applications.
+\<div align="center">
 
+\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&duration=3500&pause=1200&color=00BFFF&center=true&vCenter=true&width=850&lines=Building+Intelligent+Applications;Developing+Salesforce+Solutions;Exploring+Artificial+Intelligence;Creating+Modern+Full-Stack+Projects;Always+Learning.+Always+Building](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&size=18\&duration=3500\&pause=1200\&color=00BFFF\&center=true\&vCenter=true\&width=850\&lines=Building+Intelligent+Applications;Developing+Salesforce+Solutions;Exploring+Artificial+Intelligence;Creating+Modern+Full-Stack+Projects;Always+Learning.+Always+Building)." />
 
-* 💻 Salesforce Developer 
-* ⚡ Skilled in **Apex, LWC, SOQL, Triggers, Flows**
-* 🔧 Building real-world Salesforce projects
+\<br/>
 
+Building intelligent and scalable software solutions using Salesforce, Python, Django, React, and Artificial Intelligence.
 
----
+Focused on developing practical applications that combine backend engineering, AI integration, cloud technologies, and modern user experiences.
 
-# 🛠️ Salesforce Skills
+\<br/>
 
-<p align="left">
+\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
+\<img src="[https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&label=Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge\&logo=github\&label=Followers)"/>
+\</a>
 
-<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
+\<a href="[https://github.com/YOUR_USERNAME?tab=repositories](https://github.com/YOUR_USERNAME?tab=repositories)">
+\<img src="[https://img.shields.io/badge/Projects-View%20Repositories-black?style=for-the-badge&logo=github](https://img.shields.io/badge/Projects-View%20Repositories-black?style=for-the-badge\&logo=github)"/>
+\</a>
 
-<img src="https://img.shields.io/badge/Apex-1798C1?style=for-the-badge&logo=salesforce&logoColor=white"/>
+\<a href="YOUR_LINKEDIN_URL">
+\<img src="[https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=for-the-badge\&logo=linkedin)"/>
+\</a>
 
-<img src="https://img.shields.io/badge/LWC-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
+\<a href="mailto\:YOUR_EMAIL">
+\<img src="[https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge\&logo=gmail)"/>
+\</a>
 
-<img src="https://img.shields.io/badge/SOQL-1798C1?style=for-the-badge&logo=salesforce&logoColor=white"/>
+\<br/>\<br/>
 
-<img src="https://img.shields.io/badge/Apex%20Triggers-1798C1?style=for-the-badge&logo=salesforce&logoColor=white"/>
+\<img src="[https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=00BFFF](https://komarev.com/ghpvc/?username=YOUR_USERNAME\&style=for-the-badge\&color=00BFFF)"/>
 
-<img src="https://img.shields.io/badge/Salesforce%20Flows-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Data%20Cloud-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
-
-
-
-
-</p>
-
----
-
-
-
+\</div>
 
 ---
 
-### 💳 Payment Integration Project
+## Overview
 
-Salesforce payment management application with transaction tracking and dashboard functionality.
-
-**Technologies:**
-
-`Apex` `LWC` `Experience Cloud` `API Integration`
-
-### 🎮 Playsphere 
-Multiplayer Gaming and Entertainment Platform
-
-**Technologies:**
-
-`Python` `Django` `Typescript` `MySQL`
-
----
----
-
-
-
-
-# 👀 Profile Views
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=tejas6533&style=for-the-badge&color=blue" alt="Profile Views"/>
-
-</p>
+```text
+Name          : Tejas Tagde
+Education     : B.Tech — Computer Science & Engineering
+Role          : Salesforce Developer
+Interests     : Artificial Intelligence • Cloud Computing
+                Backend Engineering • Full-Stack Development
+Technologies  : Salesforce • Apex • LWC • Python • Django
+                React • TypeScript • SQL • MySQL
+Current Focus : CodePulse AI — AI-Powered Code Intelligence Platform
+Goal          : Building scalable, intelligent, real-world applications
+Location      : India
+```
 
 ---
 
-# ⭐ Thanks for Visiting!
+## Technical Skills
 
-### Always Learning. Always Building. Always Improving. 🚀
+**Salesforce**
 
+- Apex
+- Lightning Web Components (LWC)
+- SOQL & SOSL
+- Triggers & Trigger Handler
+- Salesforce Flows
+- Salesforce Security
 
+**Programming & Backend**
+
+- Python
+- JavaScript
+- TypeScript
+- Django & Django REST Framework
+- SQL
+
+**Frontend & Database**
+
+- React.js
+- HTML5 & CSS3
+- Tailwind CSS
+- MySQL
+
+**Tools & Technologies**
+
+- Git & GitHub
+- VS Code
+- Postman
+- Ollama
+- REST API Integration
+
+---
+
+## Featured Projects
+
+### CodePulse AI
+
+AI-powered code intelligence platform designed to analyze repositories, review source code, identify bugs, and provide intelligent code explanations.
+
+**Tech Stack:** Python, Django REST Framework, React, TypeScript, MySQL, Ollama, Qwen 2.5.
+
+### Salesforce Projects
+
+Developing Salesforce applications using Apex, Lightning Web Components, SOQL, Triggers, and Flows.
+
+**Focus:** Business automation, CRM customization, and API integration.
+
+---
+
+## Currently Learning
+
+- Advanced Salesforce Development
+- AI & Large Language Models
+- Backend System Design
+- REST API Architecture
+- Scalable Full-Stack Applications
+
+---
+
+## GitHub Statistics
+
+\<div align="center">
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
+
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+
+\<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME\&theme=tokyonight\&hide_border=true)"/>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### "Turning ideas into intelligent solutions, one project at a time."
+
+**Thanks for visiting my profile!**
+
+\</div>
