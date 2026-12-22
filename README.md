@@ -45,11 +45,11 @@ artificial intelligence, and thoughtful product design.
 ```text
 Name          : Tejas Tagde
 Education     : B.Tech — Computer Science & Engineering
-Interests     : Artificial Intelligence • Salesforce Development
-                Backend Engineering • Full-Stack Development
+Interests     :  • Salesforce Development
+                 • Full-Stack Development
 Technologies  : Apex • LWC • Python • Django • React • TypeScript
 Current Focus : CodePulse AI — AI-Powered Code Intelligence Platform
 Goal          : Building intelligent applications that solve real problems
-Location      : India
+Location      : Nagpur
 ```
 
